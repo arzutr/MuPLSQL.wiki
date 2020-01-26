@@ -1,4 +1,4 @@
 Welcome to the MutationTestingForPL-SQL wiki!
 
-PL/SQL Mutation Execution Framework is prepared for creating and executing Mutants. Framework composed from two parts. 
+PL/SQL Mutation Execution Framework was prepared for creating and executing Mutants. Framework composed from two parts. 
 The first PL/SQL Mutant Generation part contains  creating mutants according to definitions in the TMUTATION table and the second part PLSQL Mutant Deployer deploys creating mutant files to the target database and execute all of the defined test cases.
