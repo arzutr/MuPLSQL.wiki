@@ -1,4 +1,4 @@
-<h4>Welcome to the MutationTestingForPL-SQL wiki!</h4>
+<h1>Welcome to the MutationTestingForPL-SQL wiki!</h1>
 
 muPLSQL is a tool for creating and executing Mutants for PL/SQL Programs. 
 
