@@ -18,7 +18,7 @@ Arzu Behiye TARIMCI, Hasan Sözer
 <li>Editing configuration file</li>
 <li>Running WinMain.cmd </li>
 
-<h2>For Unix:<h2>
+<h2>For Unix:</h2>
 
 <li>Create jar file via build.xml  </li>
 <li>Editing configuration file</li>
