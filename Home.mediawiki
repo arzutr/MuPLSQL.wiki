@@ -10,9 +10,4 @@ Arzu Behiye TARIMCI, Hasan Sözer
 
 <h2>Getting Started</h2>
 
-muPLSQL is a tool for creating and executing Mutants for PL/SQL Programs. 
-
-Framework composed from two parts. 
-
-The first PL/SQL Mutant Generation part contains  creating mutants according to definitions in the TMUTATION table and the second part PLSQL Mutant Deployer deploys creating mutant files to the target database and execute all of the defined test cases.
-
+<p>Configuration is needed. .conf extention file s hould be on classpath.</p>
