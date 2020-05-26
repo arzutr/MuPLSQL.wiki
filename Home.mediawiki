@@ -7,6 +7,9 @@ Arzu Behiye TARIMCI, Hasan Sözer
 <li> JDK > Java 8</li>
 <li> Oracle Database instance  > Oracle 8</li>
 
+
+<h2>Getting Started</h2>
+
 muPLSQL is a tool for creating and executing Mutants for PL/SQL Programs. 
 
 Framework composed from two parts. 
