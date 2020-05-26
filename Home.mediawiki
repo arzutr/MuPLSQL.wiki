@@ -12,15 +12,14 @@ Arzu Behiye TARIMCI, Hasan Sözer
 
 <p>Configuration is needed. .conf extention file should be on classpath.</p>
 
-<h2>For Windows: </h2>
-
 <li>Create jar file via build.xml  </li>
 <li>Editing configuration file</li>
+
+<h2>For Windows: </h2>
+
 <li>Running WinMain.cmd </li>
 
 <h2>For Unix:</h2>
 
-<li>Create jar file via build.xml  </li>
-<li>Editing configuration file</li>
 <li>Running WinMain.sh</li>
 
