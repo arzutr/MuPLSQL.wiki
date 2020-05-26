@@ -10,4 +10,4 @@ Arzu Behiye TARIMCI, Hasan Sözer
 
 <h2>Getting Started</h2>
 
-<p>Configuration is needed. .conf extention file s hould be on classpath.</p>
+<p>Configuration is needed. .conf extention file should be on classpath.</p>
