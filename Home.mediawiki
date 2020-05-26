@@ -1,5 +1,12 @@
 <h1>Welcome to the MutationTestingForPL-SQL wiki!</h1>
 
+Arzu Behiye TARIMCI, Hasan Sözer
+
+<h2>Prerequisite</h2>
+
+<li> JDK > Java 8</li>
+<li> Oracle Database instance  > Oracle 8</li>
+
 muPLSQL is a tool for creating and executing Mutants for PL/SQL Programs. 
 
 Framework composed from two parts. 
