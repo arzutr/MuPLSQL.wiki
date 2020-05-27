@@ -1,6 +1,6 @@
 <h1>Welcome to the MutationTestingForPL-SQL wiki!</h1>
 
-Arzu Behiye TARIMCI, Hasan Sözer
+Arzu B. TARIMCI
 
 <h2>Prerequisite</h2>
 
