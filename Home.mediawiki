@@ -1,4 +1,4 @@
-<h1 style="color:red;"> Welcome to the MutationTestingForPL-SQL wiki! </h1>
+<p style="font-size:50px;color:red;"> Welcome to the MutationTestingForPL-SQL wiki! </p>
 
 A.Behiye TARIMCI
 
