@@ -1,7 +1,6 @@
 <h1> Welcome to the MutationTestingForPL-SQL wiki! </h1>
 
-A.Behiye TARIMCI
-![General Info](https://github.com/arzutr/MuPLSQL/blob/master/Documents/generalinfo.PNG)
+![ ](https://github.com/arzutr/MuPLSQL/blob/master/Documents/generalinfo.PNG)
 <h2>Prerequisite</h2>
 
 <li> JDK al least Java 8</li>
@@ -23,3 +22,5 @@ A.Behiye TARIMCI
 
 <li>Running WinMain.sh</li>
 
+Thanks for reading.
+A.Behiye TARIMCI
