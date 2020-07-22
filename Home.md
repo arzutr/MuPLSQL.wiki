@@ -5,7 +5,7 @@
 
 <li> JDK al least Java 8</li>
 <li> Oracle Database instance  > Oracle 9</li>
-<li> Apache Ant <li/>
+<li> Apache Ant<li/>
 
 <h2>Getting Started</h2>
 
@@ -23,4 +23,5 @@
 <li>Running WinMain.sh</li>
 
 Thanks for reading.
+<br>
 A.Behiye TARIMCI
