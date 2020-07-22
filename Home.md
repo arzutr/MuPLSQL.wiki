@@ -1,7 +1,7 @@
 <h1> Welcome to the MutationTestingForPL-SQL wiki! </h1>
 
 A.Behiye TARIMCI
-
+![General Info](Documents/generalinfo.PNG)
 <h2>Prerequisite</h2>
 
 <li> JDK al least Java 8</li>
