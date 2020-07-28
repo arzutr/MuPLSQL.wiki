@@ -1,6 +1,6 @@
 <h1> Welcome to the MutationTestingForPL-SQL wiki! </h1>
 
-![ ](https://github.com/arzutr/MuPLSQL/blob/master/Documents/images/generalinfo.PNG)
+![ ](https://github.com/arzutr/oracle_plsql_sample/blob/master/images/generalinfo.PNG)
 <h2>Prerequisite</h2>
 
 <li> JDK al least Java 8</li>
