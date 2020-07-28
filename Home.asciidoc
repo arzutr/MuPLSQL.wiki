@@ -6,7 +6,7 @@
 *  JDK > Java 8. 
 *  Oracle Database instance  > Oracle 9i
 
-##Getting Started
+## Getting Started
 
 * Configration for database objects
 * Configuration for Java Executable(muPLSQL)
