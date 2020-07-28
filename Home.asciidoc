@@ -10,7 +10,7 @@
 
 * Configration for database objects
 * Configuration for Java Executable(muPLSQL)
-  - properties file
+  - properties file (muPLSQL.properties)
   - necessary jar files
   - database user for mutation
 
