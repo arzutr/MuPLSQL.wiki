@@ -35,28 +35,26 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs. In the following 
  
 *Configuration for Java Executable(muPLSQL)*
   - properties file (muPLSQL.properties)
-
-  - necessary jar files
+  - necessary jar files(ojdbc6.jar,ora18i.jar)
   - database user for mutation
   - physical path of source codes should be matched on the list at the table TMUTATION
 
-** For Windows:
+** Command line commands:
 
-*startMutantGen.cmd*
+In the *startMutantGen.cmd* file:
 
-** For Unix:
-
-*startMutantGen.sh*
+/* java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLSQL\liblib\ora18n.jar;.\lib\spinatplsql_parser.jar   org.muplsql.mg.WinMain  &
+*/
 
 ** Installation and SetUp For Test Case Execution
 
 When mutant generation is completed, the next step is testing mutants with existing test cases.
-Test cases are defined in the **TMUTATION_TESTCASE** table. 
+Test cases are defined in the *TMUTATION_TESTCASE* table. 
 
 Two important step exist:
 
-* *PKG_MUTATION* should be deployed in the database
-* Database connections and mutants file paths should be defined in muPLSQL.properties file.
+1. /PKG_MUTATION/* should be deployed in the database
+1. Database connections and mutants file paths should be defined in *muPLSQL.properties* file.
 
 ** For Windows:
 
