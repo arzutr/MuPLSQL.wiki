@@ -1,6 +1,6 @@
 *Overview*
 
-muPLSQL is a toolset for mutation testing for PL/SQL programs.In the following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
+muPLSQL is a toolset for mutation testing for PL/SQL programs. In the following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
 
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/MutationTestingforPLSQL.jpg]]
 
@@ -40,16 +40,13 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs.In the following f
   - database user for mutation
   - physical path of source codes should be matched on the list at the table TMUTATION
 
-
-
-
 ** For Windows:
 
-* startMutantGen.cmd*
+*startMutantGen.cmd*
 
 ** For Unix:
 
-* startMutantGen.sh*
+*startMutantGen.sh*
 
 ** Installation and SetUp For Test Case Execution
 
