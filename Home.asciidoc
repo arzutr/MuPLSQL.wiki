@@ -20,9 +20,7 @@ image::https://github.com/arzutr/oracle_plsql_sample/blob/master/images/Mutation
   - database user for mutation
   - physical path of source codes should be matched on the list at the table TMUTATION
 
-In the following link, installation and sample table views exist: 
 
-https://muplsql.blogspot.com/2020/07/muplsql-installation-for-mutant.html
 
 
 ## For Windows:
@@ -50,7 +48,4 @@ startTestCaseExecutor.cmd file is used to executing of test cases.
 Required jars are listed below:
 * ora18i.jar
 * ojdbc6.jar
-
-
-Please see muPLSQL's blog page for detail: https://muplsql.blogspot.com
 
