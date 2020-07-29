@@ -30,13 +30,13 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs. In the following 
 
 *Step1: Configuration for database objects*
 
-1. Create Tables
+* Create Tables
 
 muPLSQL uses following database tables. These tables must be created before starting mutant generation.
 
-|Table Name 		| Table Content|
-| ------------- 	| ------------- |
-|TMUTATION		|Database objects that are subject to mutation|
+|Table Name| Table Content|
+| --- | --- |
+|TMUTATION|Database objects that are subject to mutation|
 |TMUTATION_OPERATIONS|Names of the created mutants and corresponding objects|
 |TMUTATION_OPERATORS|The set of defined mutation operators|
 |TMUTATION_TESTCASE|The list  of test cases|
@@ -44,8 +44,8 @@ muPLSQL uses following database tables. These tables must be created before star
 |TMUTATION_OPERATOR_DETAIL|Mutation Operator configuration|
 
 
-1.Specify schema name and execute create objects in Oracle database.(MuPLSQL/DB/create_objects.sql)
-1.Add definition about database objects will be applied on mutation testing
+* Specify schema name and execute create objects in Oracle database.(MuPLSQL/DB/create_objects.sql)
+* Add definition about database objects will be applied on mutation testing
      *TMUTATION* table keeps a list of objects
  
 *Step2: Configuration for Java Executable(muPLSQL)*
