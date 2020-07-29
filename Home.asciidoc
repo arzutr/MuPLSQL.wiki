@@ -25,11 +25,11 @@ https://muplsql.blogspot.com/2020/07/muplsql-installation-for-mutant.html
 
 ## For Windows:
 
-* Running startMutantGen.cmd
+* startMutantGen.cmd
 
 ## For Unix:
 
-* Running startMutantGen.sh
+* startMutantGen.sh
 
 ## Installation and SetUp For Test Case Execution
 
