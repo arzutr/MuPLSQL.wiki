@@ -18,6 +18,10 @@
   - database user for mutation
   - physical path of source codes should be matched on the list at the table TMUTATION
 
+In the following link, installation and sample table views exist: 
+
+https://muplsql.blogspot.com/2020/07/muplsql-installation-for-mutant.html
+
 
 ## For Windows:
 
