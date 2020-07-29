@@ -38,7 +38,7 @@ Run create_objects.sql file on the database, file path is in the below:
 https://github.com/arzutr/MuPLSQL/blob/master/DB/create_objects.sql
 #+END_QUOTE
 
-SQL file(create_objects.sql)  creates the database tables are listed in the following table. 
+SQL file(create_objects.sql)  creates database tables are listed in the following table. 
 
 |Table Name | Table Content|
 |TMUTATION|Database objects that are subject to mutation|
@@ -70,9 +70,10 @@ SQL file(create_objects.sql)  creates the database tables are listed in the foll
 |DB_MUTANT_URL|Working database connection information for Java application|jdbc:oracle:thin:@localhost:1521:xe|
 |WORKING_MODE|STATIC version is available|STATIC/DYNAMIC|
 
-  - necessary jar files(ojdbc6.jar,ora18i.jar,spinatplsql_parser.jar,muPLSQL.jar)
-  - database user for mutation
-  - physical path of source codes should be matched on the list at the table *TMUTATION*
+  - Necessary jar files (ojdbc6.jar,ora18i.jar,spinatplsql_parser.jar,muPLSQL.jar)
+  - Database user for mutation
+  - Physical path of source codes should be matched on the list at the table *TMUTATION*
+    Physical path is defined as value of property *READ_FOLDER_NAME*
 
 ** Command line commands:
 
@@ -82,6 +83,9 @@ In the *startMutantGen.cmd* file:
 java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLSQL\liblib\ora18n.jar;.\lib\spinatplsql_parser.jar   org.muplsql.mg.WinMain  &
 #+END_QUOTE
 
+When mutant generation is completed, created mutants are saved in the *TMUTATION_OPERATIONS* table on the database and changed source codes are
+saved in the physical path already defined for property value of *WRITE_FOLDER_NAME*.
+
 ** Installation and SetUp For Test Case Execution
 
 When mutant generation is completed, the next step is testing mutants with existing test cases.
@@ -89,7 +93,7 @@ Test cases are defined in the *TMUTATION_TESTCASE* table.
 
 Two important step exist:
 
-1. /PKG_MUTATION/* should be deployed in the database
+1. */PKG_MUTATION/* should be deployed in the database
 1. Database connections and mutants file paths should be defined in *muPLSQL.properties* file.
 
 ** For Windows:
