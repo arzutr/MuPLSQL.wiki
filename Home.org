@@ -21,7 +21,7 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs. In the following 
 
 
 ** Prerequisite
-  1. JDK > Java 8. 
+  1. Version of JDK > Java 8. 
   1. Oracle Database instance  > Oracle 9i
 
 ** Installation and SetUp For Mutant Generation
@@ -106,13 +106,22 @@ Required jars are listed below:
 
 startTestCaseExecutor.cmd file is used to start an application to execution of test cases on created mutants. 
 
+*Detail of startTestCaseExecutor.cmd:*
+
 #+BEGIN_QUOTE
 java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLSQL\liblib\ora18n.jar;  org.muplsql.mt.WinMainExecutor  &
 #+END_QUOTE
 
 *** How to add Test Case
 
-Test cases are defined in the *TMUTATION_TESTCASE* table. Test cases are composed as PL/SQL source code.
+When  *WinMainExecutor* is  executed, steps of test case execution as follows:
+ - Read configuration file and connect to the database. 
+ - Read mutants and follow the following steps for each mutant
+ - Deploy Mutant (Action performed by java part of muPLSQL)
+ - Execute Test Cases (Action performed by  PKG_MUTATION  is called from muPLSQL  for each deployed mutant and insert result into TMUTATION_TESTCASE_EXEC table)
+ - Update status of mutant in TMUTATION_OPERATIONS (value of IS_RUN column is updated from 0 to 1)
+
+Test cases are composed of PL/SQL codes. 
 
 *** How to add a new mutation operator
 
