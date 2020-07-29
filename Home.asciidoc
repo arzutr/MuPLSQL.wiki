@@ -1,10 +1,10 @@
 # Welcome to the MutationTestingForPL-SQL wiki!
 
-## Prerequisites
+## Prerequisite
 *  JDK > Java 8. 
 *  Oracle Database instance  > Oracle 9i
 
-## Getting Started
+## Installation and SetUp
 
 * Configration for database objects
 * Configuration for Java Executable(muPLSQL)
@@ -21,4 +21,6 @@
 
 * Running startMutantGen.sh
 
+
+Please see muPLSQL's blog page for detail: https://muplsql.blogspot.com
 
