@@ -73,7 +73,7 @@ SQL file(create_objects.sql)  creates database tables are listed in the followin
   - Necessary jar files (ojdbc6.jar,ora18i.jar,spinatplsql_parser.jar,muPLSQL.jar)
   - Database user for mutation
   - Physical path of source codes should be matched on the list at the table *TMUTATION*
-    Physical path is defined as value of property *READ_FOLDER_NAME*
+    Physical path is defined as value of property *SOURCE_FOLDER_NAME*
 
 ** Command line commands:
 
