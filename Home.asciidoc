@@ -1,6 +1,11 @@
-# Welcome to the MutationTestingForPL-SQL wiki!
+# Overview 
+
+muPLSQL is a toolset for mutation testing for PL/SQL programs.In the following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
 
 image::https://github.com/arzutr/oracle_plsql_sample/blob/master/images/MutationTestingforPLSQL.jpg[muPLSQL]
+
+## Working Database ## and ## Mutants, Mutation Testing Configuration ## could be same schema in the database or implemented as different schema in Oracle database. Mutants database corresponds the generated and saved source code files in physical  path. Their names also are kept in the  ##  Mutants, Mutation Testing Configuration ## database. ## Configuration ## corresponds to the initial properties of project which contains physical path info, working character set and database connection information. 
+
 
 ## Prerequisite
 *  JDK > Java 8. 
