@@ -33,11 +33,12 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs. In the following 
 - Create Tables
 
 Run create_objects.sql file on the database, file path is in the below:
+
 #+BEGIN_QUOTE
-(muPLSQL/DB/create_objects.sql)
+https://github.com/arzutr/MuPLSQL/blob/master/DB/create_objects.sql
 #+END_QUOTE
 
-muPLSQL uses following database tables. These tables must be created before starting mutant generation.
+SQL file(create_objects.sql)  creates the database tables are listed in the following table. 
 
 |Table Name | Table Content|
 |TMUTATION|Database objects that are subject to mutation|
@@ -47,14 +48,49 @@ muPLSQL uses following database tables. These tables must be created before star
 |TMUTATION_TESTCASE_EXEC|Test execution results|
 |TMUTATION_OPERATOR_DETAIL|Mutation Operator configuration|
 
-- Add definition about database objects will be applied on mutation testing
-     *TMUTATION* table keeps a list of objects
- 
+- Add definition to the *TMUTATION* table about database objects (package/procedure/function) will be applied on mutation testing
+
+- Add definition about mutation operators 
+
+|OPERATOR_NAME |MUTATION_OPERATOR_ID|SOURCE|
+|AOR|2|GENERIC|
+|ROR|3|GENERIC|
+ABS|1|GENERIC|
+|LCR|5|GENERIC|
+CRP|4|GENERIC|
+|AFR|6|SQL|
+NLF|7|SQL|
+|ORD|8|SQL|
+|UNI|9|SQL|
+|WROR|10|SQL|
+|WLCR|11|SQL|
+|CMR|12|PLSQL|
+|QER|13|PLSQL|
+EXI|14|PLSQL|
+|OSR|15|PLSQL|
+|OFR|16|PLSQL|
+
 *Step2: Configuration for Java Executable(muPLSQL)*
-  - properties file (muPLSQL.properties)
-  - necessary jar files(ojdbc6.jar,ora18i.jar)
+  - properties file (muPLSQL.properties) Mandatory properties are listed in the following table.
+
+|Property name|Property Detail|Sample Data|
+|SOURCE_FOLDER_NAME| Source code physical path of PL/SQL projest|C:\\mutation_testing\\source|
+|FILE_OPEN_CHARSET|File content character set|windows-1252|
+|READ_FOLDER_NAME|Physical path of mutants  for Mutant Test Case Executor|C:\\mutation_testing\\produced_ast\\|
+|WRITE_FOLDER_NAME|Physical path of mutants  for Mutant Generator|C:\\mutation_testing\\produced_ast\\|
+|FILE_LOAD_CHARSET|File content character set|windows-1252|
+|DB_USERNAME|Username of Mutants and Configuration Database|school|
+|DB_PASSWORD|Login password  of Mutants and Configuration Database|school|
+|DB_URL|Mutants database connection information for Java application|jdbc:oracle:thin:@localhost:1521:xe|
+|DB_MUTANT_USERNAME|Username of Working Database|school|
+|DB_MUTANT_PASSWORD|Login password  of Working Database|school|
+|DB_SCHEMA_NAME|Schema name of test case executor package (PKG_MUTATION)|school|
+|DB_MUTANT_URL|Working database connection information for Java application|jdbc:oracle:thin:@localhost:1521:xe|
+|WORKING_MODE|STATIC version is available|STATIC/DYNAMIC|
+
+  - necessary jar files(ojdbc6.jar,ora18i.jar,spinatplsql_parser.jar,muPLSQL.jar)
   - database user for mutation
-  - physical path of source codes should be matched on the list at the table TMUTATION
+  - physical path of source codes should be matched on the list at the table *TMUTATION*
 
 ** Command line commands:
 
