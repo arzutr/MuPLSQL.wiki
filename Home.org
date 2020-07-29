@@ -117,10 +117,12 @@ java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLS
 Test cases are composed of PL/SQL codes. *RUN_TESTCASE_PRC* method of PKG_MUTATION package is called and executed by *muPLSQL* for each deployed mutant on database.
 
 #+BEGIN_QUOTE
- PROCEDURE RUN_TESTCASE_PRC (  piov_object_name         IN     VARCHAR2, \\
-                               piov_new_object_name   IN     VARCHAR2, \\
-                               pion_mutant_id         IN     NUMBER,  \\
-                               P_ERR_MSG              OUT VARCHAR2); \hline
+
+ PROCEDURE RUN_TESTCASE_PRC (  piov_object_name         IN     VARCHAR2,
+                               piov_new_object_name     IN     VARCHAR2,
+                               pion_mutant_id           IN     NUMBER,
+                               P_ERR_MSG                OUT    VARCHAR2);
+
 #+END_QUOTE
 
 When  *startTestCaseExecutor.cmd* is  run, steps of test case execution as follows:
