@@ -10,20 +10,14 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs.In the following f
 1. Object list are read to generate mutant
 1. Mutants are generated and their name are kept in the database
 1. Generated Mutants are saved into physical path in working operating system
-
---- Test Case Execution ---
-
-1.  Configuration is read 
-1.  List of mutants are read  in order to deploy from database
-
-From 7 to 10 is processed until all of the generated mutants are deployed and executed.
-
-1.  Mutant is  read from physical path and deploy to Working  database 
+1. Configuration is read by test case executor
+1. List of mutants are read  in order to deploy from database (From 7 to 10 is processed until all of the generated mutants are deployed and executed.)
+1. Mutant is  read from physical path and deploy to Working  database 
 1. Test cases are executed and results are stored in Working database
 1. Test case execution result is saved into Mutants database
 1. Status of Executed Mutant  is updated in Mutants database
 
-** Working Database**  and  **Mutants, Mutation Testing Configuration ** could be same schema in the database or implemented as different schema in Oracle database. **Mutants** database corresponds the generated and saved source code files in physical  path. Their names also are kept in the ** Mutants, Mutation Testing Configuration**  database. **Configuration**  corresponds to the initial properties of project which contains physical path info, working character set and database connection information. 
+** Working Database **  and  ** Mutants, Mutation Testing Configuration ** could be same schema in the database or implemented as different schema in Oracle database. ** Mutants ** database corresponds the generated and saved source code files in physical  path. Their names also are kept in the ** Mutants, Mutation Testing Configuration **  database. ** Configuration **  corresponds to the initial properties of project which contains physical path info, working character set and database connection information. 
 
 
 ## Prerequisite
