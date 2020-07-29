@@ -6,16 +6,21 @@
 
 ## Installation and SetUp
 
-* Configration for database objects
+* Configuration for database objects
+  - Specify schema name and execute create objects in Oracle database.(MuPLSQL/DB/create_objects.sql)
+  - Add definition about database objects will be applied mutation testing
+     TMUTATION table keeps a list of objects
+ 
 * Configuration for Java Executable(muPLSQL)
   - properties file (muPLSQL.properties)
   - necessary jar files
   - database user for mutation
+  - physical path of source codes should be matched on the list at the table TMUTATION
 
 
 ## For Windows:
 
-* Running startMutantGen.cmd.cmd
+* Running startMutantGen.cmd
 
 ## For Unix:
 
