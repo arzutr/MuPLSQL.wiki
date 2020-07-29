@@ -50,25 +50,7 @@ SQL file(create_objects.sql)  creates the database tables are listed in the foll
 
 - Add definition to the *TMUTATION* table about database objects (package/procedure/function) will be applied on mutation testing
 
-- Add definition about mutation operators 
-
-|OPERATOR_NAME |MUTATION_OPERATOR_ID|SOURCE|
-|AOR|2|GENERIC|
-|ROR|3|GENERIC|
-|ABS|1|GENERIC|
-|LCR|5|GENERIC|
-|CRP|4|GENERIC|
-|AFR|6|SQL|
-|NLF|7|SQL|
-|ORD|8|SQL|
-|UNI|9|SQL|
-|WROR|10|SQL|
-|WLCR|11|SQL|
-|CMR|12|PLSQL|
-|QER|13|PLSQL|
-|EXI|14|PLSQL|
-|OSR|15|PLSQL|
-|OFR|16|PLSQL|
+- Definition of mutation operators to the table
 
 *Step2: Configuration for Java Executable(muPLSQL)*
   - properties file (muPLSQL.properties) Mandatory properties are listed in the following table.
