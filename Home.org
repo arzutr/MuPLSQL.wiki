@@ -114,14 +114,23 @@ java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLS
 
 *** How to add Test Case
 
-When  *WinMainExecutor* is  executed, steps of test case execution as follows:
+Test cases are composed of PL/SQL codes. *RUN_TESTCASE_PRC* procedure of PKG_MUTATION package is called by *muPLSQL* Java Part for  each mutant.
+
+#+BEGIN_QUOTE
+ PROCEDURE RUN_TESTCASE_PRC (  piov_object_name         IN     VARCHAR2,
+                               piov_new_object_name   IN     VARCHAR2,
+                               pion_mutant_id         IN     NUMBER,
+                               P_ERR_MSG              OUT VARCHAR2);
+#+END_QUOTE
+
+When  *startTestCaseExecutor.cmd* is  run, steps of test case execution as follows:
  - Read configuration file and connect to the database. 
  - Read mutants and follow the following steps for each mutant
  - Deploy Mutant (Action performed by java part of muPLSQL)
  - Execute Test Cases (Action performed by  PKG_MUTATION  is called from muPLSQL  for each deployed mutant and insert result into TMUTATION_TESTCASE_EXEC table)
  - Update status of mutant in TMUTATION_OPERATIONS (value of IS_RUN column is updated from 0 to 1)
 
-Test cases are composed of PL/SQL codes. 
+
 
 *** How to add a new mutation operator
 
