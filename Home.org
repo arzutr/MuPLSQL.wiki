@@ -53,7 +53,8 @@ SQL file(create_objects.sql)  creates database tables are listed in the followin
 - Definition of mutation operators to the table
 
 *Step2: Configuration for Java Executable(muPLSQL)*
-  - properties file (muPLSQL.properties) Mandatory properties are listed in the following table.
+
+  - properties file (muPLSQL.properties) should contain mandatory properties listed in the following table.
 
 |Property name|Property Detail|Sample Data|
 |SOURCE_FOLDER_NAME| Source code physical path of PL/SQL projest|C:\\mutation_testing\\source|
@@ -69,6 +70,7 @@ SQL file(create_objects.sql)  creates database tables are listed in the followin
 |DB_SCHEMA_NAME|Schema name of test case executor package (PKG_MUTATION)|school|
 |DB_MUTANT_URL|Working database connection information for Java application|jdbc:oracle:thin:@localhost:1521:xe|
 |WORKING_MODE|STATIC version is available|STATIC/DYNAMIC|
+
 
   - Necessary jar files (ojdbc6.jar,ora18i.jar,spinatplsql_parser.jar,muPLSQL.jar)
   - Check grants of database user for mutation testing 
@@ -99,11 +101,13 @@ Three important steps exist:
 
 ** For Windows:
 
-startTestCaseExecutor.cmd file is used to executing of test cases. 
-
 Required jars are listed below:
+
  - ora18i.jar
  - ojdbc6.jar
+ - muPLSQL.jar
+
+startTestCaseExecutor.cmd file is used to start an application to execution of test cases on created mutants. 
 
 #+BEGIN_QUOTE
 java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLSQL\liblib\ora18n.jar;  org.muplsql.mt.WinMainExecutor  &
