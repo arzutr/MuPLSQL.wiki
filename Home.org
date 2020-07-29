@@ -71,7 +71,7 @@ SQL file(create_objects.sql)  creates database tables are listed in the followin
 |WORKING_MODE|STATIC version is available|STATIC/DYNAMIC|
 
   - Necessary jar files (ojdbc6.jar,ora18i.jar,spinatplsql_parser.jar,muPLSQL.jar)
-  - Database user for mutation
+  - Check grants of database user for mutation testing 
   - Physical path of source codes should be matched on the list at the table *TMUTATION*
     Physical path is defined as value of property *SOURCE_FOLDER_NAME*
 
@@ -93,7 +93,7 @@ Test cases are defined in the *TMUTATION_TESTCASE* table.
 
 Two important step exist:
 
-1. */PKG_MUTATION/* should be deployed in the database
+1. *PKG_MUTATION* should be deployed in the database
 1. Database connections and mutants file paths should be defined in *muPLSQL.properties* file.
 
 ** For Windows:
@@ -101,6 +101,6 @@ Two important step exist:
 startTestCaseExecutor.cmd file is used to executing of test cases. 
 
 Required jars are listed below:
-* ora18i.jar
-* ojdbc6.jar
+-ora18i.jar
+-ojdbc6.jar
 
