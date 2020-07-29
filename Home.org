@@ -1,4 +1,4 @@
-* Overview 
+*Overview*
 
 muPLSQL is a toolset for mutation testing for PL/SQL programs.In the following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
 
@@ -17,21 +17,21 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs.In the following f
 1. Test case execution result is saved into Mutants database
 1. Status of Executed Mutant  is updated in Mutants database
 
-** Working ** Database  and  Mutants, Mutation Testing Configuration could be same schema in the database or implemented as different schema in Oracle database.  Mutants database corresponds the generated and saved source code files in physical  path. Their names also are kept in the Mutants, Mutation Testing Configuration database. Configuration corresponds to the initial properties of project which contains physical path info, working character set and database connection information. 
+*Working* Database  and  *Mutants, Mutation Testing Configuration* could be same schema in the database or implemented as different schema in Oracle database.  Mutants database corresponds the generated and saved source code files in physical  path. Their names also are kept in the Mutants, Mutation Testing Configuration database. Configuration corresponds to the initial properties of project which contains physical path info, working character set and database connection information. 
 
 
-## Prerequisite
-*  JDK > Java 8. 
-*  Oracle Database instance  > Oracle 9i
+** Prerequisite
+  1. JDK > Java 8. 
+  1. Oracle Database instance  > Oracle 9i
 
-## Installation and SetUp For Mutant Generation
+** Installation and SetUp For Mutant Generation
 
-* Configuration for database objects
+* Configuration for database objects *
   - Specify schema name and execute create objects in Oracle database.(MuPLSQL/DB/create_objects.sql)
   - Add definition about database objects will be applied on mutation testing
      **TMUTATION** table keeps a list of objects
  
-* Configuration for Java Executable(muPLSQL)
+* Configuration for Java Executable(muPLSQL)*
   - properties file (muPLSQL.properties)
 
   - necessary jar files
@@ -41,25 +41,25 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs.In the following f
 
 
 
-## For Windows:
+** For Windows:
 
-* startMutantGen.cmd
+* startMutantGen.cmd*
 
-## For Unix:
+** For Unix:
 
-* startMutantGen.sh
+* startMutantGen.sh*
 
-## Installation and SetUp For Test Case Execution
+** Installation and SetUp For Test Case Execution
 
 When mutant generation is completed, the next step is testing mutants with existing test cases.
 Test cases are defined in the **TMUTATION_TESTCASE** table. 
 
 Two important step exist:
 
-* **PKG_MUTATION** should be deployed in the database
+* *PKG_MUTATION* should be deployed in the database
 * Database connections and mutants file paths should be defined in muPLSQL.properties file.
 
-## For Windows:
+** For Windows:
 
 startTestCaseExecutor.cmd file is used to executing of test cases. 
 
