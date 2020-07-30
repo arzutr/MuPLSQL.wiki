@@ -1,21 +1,19 @@
 *Overview*
 
-muPLSQL is a toolset for mutation testing for PL/SQL programs. In the following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
+muPLSQL is a toolset for mutation testing for PL/SQL programs. The following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
 
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/MutationTestingforPLSQL.jpg]]
 
 *Mutant Generation*
 
 1. Configuration is read 
-1. Object list are read to generate mutant
-1. Mutants are generated and their name are kept in the database
+1. The List of Objects are read to generate mutant
+1. Mutants are generated and their names are kept in the database
 1. Generated Mutants are saved into physical path in working operating system
 1. Configuration is read by test case executor
-1. List of mutants are read  in order to deploy from database (from 7 to 10 is processed until all of the generated mutants are deployed and executed.)
-1. Mutant is  read from physical path and deploy to Working  database 
-1. Test cases are executed and results are stored in Working database
-1. Test case execution result is saved into Mutants database
-1. Status of Executed Mutant  is updated in Mutants database
+1. List of mutants are retrieved for their deployment on the database (from 7 to 10 is processed until all of the generated mutants are deployed and executed.)
+1. Mutant is  read from physical path and deployed to Working  database 
+1. Test case execution result is saved and status of executed mutant  is updated in Mutants database
 
 *Working* Database  and  *Mutants, Mutation Testing Configuration* could be same schema in the database or implemented as different schema in Oracle database.  *Mutants* database corresponds the generated and saved source code files in physical  path. Their names also are kept in the *Mutants, Mutation Testing Configuration* database. *Configuration* corresponds to the initial properties of project which contains physical path info, working character set and database connection information. 
 
