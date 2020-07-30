@@ -24,21 +24,21 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs. The following fig
 
 ** Installation and SetUp For Mutant Generation
 
-*Assumption*: There is already exist a working Oracle database.
+*Assumption*: There already exists a working Oracle installed.
 
 *Step1: Configuration for database objects*
 
 - Create Tables
 
-Run create_objects.sql file on the database, file path is in the below:
+Run create_objects.sql file on the database. The file path as follows:
 
 #+BEGIN_QUOTE
 https://github.com/arzutr/MuPLSQL/blob/master/DB/create_objects.sql
 #+END_QUOTE
 
-SQL file(create_objects.sql)  creates database tables are listed in the following table. 
+This script file creates database tables that are listed below. 
 
-|Table Name | Table Content|
+|*Table Name* | *Table Content*|
 |TMUTATION|Database objects that are subject to mutation|
 |TMUTATION_OPERATIONS|Names of the created mutants and corresponding objects|
 |TMUTATION_OPERATORS|The set of defined mutation operators|
