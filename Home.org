@@ -2,7 +2,7 @@
 
 muPLSQL is a toolset for mutation testing for PL/SQL programs. The following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
 
-[[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/MutationTestingforPLSQL.jpg]]
+[[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/MutationTestingforPLSQL.JPG]]
 
 *Mutant Generation*
 
@@ -19,7 +19,7 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs. The following fig
 
 
 ** Prerequisite
-  1. Version of Java Development Kit JDK >= (1.8) 
+  1. Version of Java Development Kit(JDK) >= 1.8
   1. Oracle Database instance  > Oracle 9i
 
 ** Installation and SetUp For Mutant Generation
