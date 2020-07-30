@@ -10,10 +10,10 @@ muPLSQL is a toolset for mutation testing of PL/SQL programs. The following figu
 1. The list of objects are read to generate mutants
 1. Mutants are generated and their names are kept in the database
 1. Generated mutants are saved to a given physical path in the working system
-1. Configuration is read by test case executor
-1. List of mutants are retrieved for their deployment on the database (from 7 to 10 is processed until all of the generated mutants are deployed and executed.)
-1. Mutant is  read from physical path and deployed to *Working*  database 
-1. Test case execution result is saved and status of the executed mutant  is updated in *Mutants,Mutation Testing Configuration* database
+1. Configuration is read by the Test Case Executor
+1. List of mutants are retrieved for their deployment on the database (steps from 7 to 10 are processed until all of the generated mutants are deployed and executed)
+1. Mutant is read from the provided physical path and deployed to the *Working*  database 
+1. Test case execution result is saved and status of the executed mutant is updated in *Mutants* and *Mutation Testing Configuration* databases
 
 *Working* Database  and  *Mutants, Mutation Testing Configuration* could be the same schema in the database or implemented as different schemas in Oracle database.  *Mutants-DB*  corresponds to the generated and saved source code files in physical  path. Their names also are  kept in  *Mutants, Mutation Testing Configuration* database. *Configuration-DB* corresponds to the initial properties of the project contains the physical path info, working character set and database connection information. 
 
