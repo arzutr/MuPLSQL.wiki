@@ -9,7 +9,7 @@ muPLSQL is a toolset for mutation testing of PL/SQL programs. The following figu
 1. Configuration is read 
 1. The list of objects are read to generate mutants
 1. Mutants are generated and their names are kept in the database
-1. Generated Mutants are saved into physical path in working operating system
+1. Generated mutants are saved to a given physical path in the working system
 1. Configuration is read by test case executor
 1. List of mutants are retrieved for their deployment on the database (from 7 to 10 is processed until all of the generated mutants are deployed and executed.)
 1. Mutant is  read from physical path and deployed to *Working*  database 
