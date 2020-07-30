@@ -93,7 +93,7 @@ Three important steps exist:
    - The property value of *WRITE_FOLDER_NAME* should correspond to physical path of generated mutants 
 
 
-*The following command starts test execution for created mutants:*
+*The following command to start test case execution for created mutants:*
 
 #+BEGIN_QUOTE
 java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLSQL\liblib\ora18n.jar;  org.muplsql.mt.WinMainExecutor  &
@@ -114,7 +114,7 @@ Test cases are composed of PL/SQL codes. *RUN_TESTCASE_PRC* method of PKG_MUTATI
 
 ```
 
-When  *startTestCaseExecutor.cmd* is  run, steps of test case execution as follows:
+When  *test case execution* is started, steps of test case execution as follows:
  - Read configuration file and connect to the database. 
  - Read mutants and follow the following steps for each mutant
  - Deploy Mutant (Action performed by java part of muPLSQL)
