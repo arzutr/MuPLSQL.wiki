@@ -65,7 +65,7 @@ This script file creates database tables that are listed below.
 |DB_URL|Mutants database connection information for Java application|jdbc:oracle:thin:@localhost:1521:xe|
 |DB_MUTANT_USERNAME|Username of Working Database|scott|
 |DB_MUTANT_PASSWORD|Login password  of Working Database|tiger|
-|DB_SCHEMA_NAME|Schema name of test case executor package (PKG_MUTATION)|school|
+|DB_SCHEMA_NAME|Schema name of test case executor package (PKG_MUTATION)|hr|
 |DB_MUTANT_URL|Working database connection information for Java application|jdbc:oracle:thin:@localhost:1521:xe|
 
   - Database users should have a grant to created database objects for mutation testing
