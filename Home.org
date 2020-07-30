@@ -38,7 +38,8 @@ https://github.com/arzutr/MuPLSQL/blob/master/DB/create_objects.sql
 
 This script file creates database tables that are listed below. 
 
-|*Table Name* | *Table Content*|
+|Table Name | Table Content|
+|------------------+------------------|
 |TMUTATION|Database objects that are subject to mutation|
 |TMUTATION_OPERATIONS|Names of the created mutants and corresponding objects|
 |TMUTATION_OPERATORS|The set of defined mutation operators|
