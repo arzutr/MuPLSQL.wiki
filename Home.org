@@ -15,7 +15,7 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs. The following fig
 1. Mutant is  read from physical path and deployed to *Working*  database 
 1. Test case execution result is saved and status of the executed mutant  is updated in *Mutants,Mutation Testing Configuration* database
 
-*Working* Database  and  *Mutants, Mutation Testing Configuration* could be the same schema in the database or implemented as different schemas in Oracle database.  *Mutants-DB*  corresponds to the generated and saved source code files in physical  path. Their names also are also kept in  *Mutants, Mutation Testing Configuration* database. *Configuration-DB* corresponds to the initial properties of the project which contains the physical path info, working character set and database connection information. 
+*Working* Database  and  *Mutants, Mutation Testing Configuration* could be the same schema in the database or implemented as different schemas in Oracle database.  *Mutants-DB*  corresponds to the generated and saved source code files in physical  path. Their names also are  kept in  *Mutants, Mutation Testing Configuration* database. *Configuration-DB* corresponds to the initial properties of the project contains the physical path info, working character set and database connection information. 
 
 
 ** Prerequisite
@@ -43,7 +43,7 @@ This script file creates database tables that are listed below.
 |TMUTATION|Database objects that are subject to mutation|
 |TMUTATION_OPERATIONS|Names of the created mutants and corresponding objects|
 |TMUTATION_OPERATORS|The set of defined mutation operators|
-|TMUTATION_TESTCASE|The list  of test cases|
+|TMUTATION_TESTCASE|The list of test cases|
 |TMUTATION_TESTCASE_EXEC|Test execution results|
 |TMUTATION_OPERATOR_DETAIL|Mutation Operator configuration|
 
@@ -82,7 +82,7 @@ java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLS
 When mutant generation is completed, created mutants are saved in the *TMUTATION_OPERATIONS* table on the database and changed source codes are
 saved in the physical path already defined for property value of *WRITE_FOLDER_NAME*.
 
-** Installation and SetUp For Test Case Execution
+** Installation and SetUp for Test Case Execution
 
 When mutant generation is completed, the next step is testing mutants with existing test cases.
 
@@ -121,14 +121,14 @@ When  *test case execution* is started, steps of test case execution as follows:
  - Execute Test Cases (Action performed by  PKG_MUTATION  is called from muPLSQL  for each deployed mutant and insert result into TMUTATION_TESTCASE_EXEC table)
  - Update status of mutant in *TMUTATION_OPERATIONS* (value of IS_RUN column is updated from 0 to 1)
 
-When  *RUN_TESTCASE_PRC* method of the *PKG_MUTATION* package  is called with mutant_id(pion_mutant_id),mutant_name(piov_new_object_name) parameters, corresponding test cases are retrieved from database. PL/SQL code is generated and executed for each retrieved test case. 
+When  *RUN_TESTCASE_PRC* method of the *PKG_MUTATION* package  is called with mutant_id(pion_mutant_id),mutant_name(piov_new_object_name) parameters, corresponding test cases are retrieved from database. PL/SQL code is generated to execute for each retrieved test case. 
 
 The sample generated PL/SQL code of test case as follows:
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/generated_codeblock.png]]
 
 *** How to add a new mutation operator
 
-Current(Static) version of muPLSQL requires two definitions on database table and java source code in muPLSQL. 
+muPLSQL requires two definitions on database table and java source code. 
 
 Every Mutant generator class extends from MITransformer class. 
  
