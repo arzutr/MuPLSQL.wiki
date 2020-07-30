@@ -19,7 +19,7 @@ muPLSQL is a toolset for mutation testing for PL/SQL programs. The following fig
 
 
 ** Prerequisite
-  1. Version of JDK > Java 8. 
+  1. Version of Java Development Kit JDK >= (1.8) 
   1. Oracle Database instance  > Oracle 9i
 
 ** Installation and SetUp For Mutant Generation
