@@ -119,9 +119,9 @@ When  *startTestCaseExecutor.cmd* is  run, steps of test case execution as follo
  - Read mutants and follow the following steps for each mutant
  - Deploy Mutant (Action performed by java part of muPLSQL)
  - Execute Test Cases (Action performed by  PKG_MUTATION  is called from muPLSQL  for each deployed mutant and insert result into TMUTATION_TESTCASE_EXEC table)
- - Update status of mutant in TMUTATION_OPERATIONS (value of IS_RUN column is updated from 0 to 1)
+ - Update status of mutant in *TMUTATION_OPERATIONS* (value of IS_RUN column is updated from 0 to 1)
 
-When  method of RUN_TESTCASE_PRC of the PKG_MUTATION package  is called with mutant_id,mutant_name parameters, corresponding test cases are read from db and PL/SQL code is generated and executed for each test case dynamically. 
+When  *RUN_TESTCASE_PRC* method of the *PKG_MUTATION* package  is called with mutant_id(pion_mutant_id),mutant_name(piov_new_object_name) parameters, corresponding test cases are read from db and PL/SQL code is generated and executed for each test case dynamically. 
 
 The sample generated PL/SQL code of test case as follows:
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/generated_codeblock.png]]
