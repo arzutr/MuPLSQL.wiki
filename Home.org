@@ -2,7 +2,7 @@
 
 muPLSQL is a toolset for mutation testing of PL/SQL programs. The following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
 
-[[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/muplsql.png]]
+[[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/figure_muplsql.png]]
 
 *Mutant Generation*
 
@@ -15,7 +15,7 @@ muPLSQL is a toolset for mutation testing of PL/SQL programs. The following figu
 1. Mutant is read from the provided physical path and deployed to the *Testbed*  database 
 1. Test case execution result is saved and status of the executed mutant is updated in the *Mutant Status* database
 
-*Testbed-DB* and  *Mutant Status DB* could be the same schema in the database or implemented as different schemas in Oracle database.  *Mutants-DB*  corresponds to the generated and saved source code files in physical  path. Their names also are  kept in  *Mutant Status* database. *Configuration-DB* corresponds to the initial properties of the project contains the physical path info, working character set and database connection information. 
+*Testbed-DB* and  *Mutant-Status-DB* could be the same schema in the database or implemented as different schemas in Oracle database.  *Mutants-DB*  corresponds to the generated and saved source code files in physical path. Their names also are  kept in  *Mutant-Status-DB*. *Configuration-DB* corresponds to the initial properties of the project contains the physical path info, working character set and database connection information. 
 
 
 ** Prerequisite
