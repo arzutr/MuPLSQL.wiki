@@ -12,8 +12,8 @@ muPLSQL is a toolset for mutation testing of PL/SQL programs. The following figu
 1. Generated mutants are saved to a given physical path in the working system
 1. Configuration is read by the Test Case Executor
 1. List of mutants are retrieved for their deployment on the database (steps from 7 to 10 are processed until all of the generated mutants are deployed and executed)
-1. Mutant is read from the provided physical path and deployed to the *Testbed*  database 
-1. Test case execution result is saved and status of the executed mutant is updated in the *Mutant Status* database
+1. Mutant is read from the provided physical path and deployed to the *Testbed-DB* 
+1. Test case execution result is saved and status of the executed mutant is updated in the *Mutant-Status-DB* 
 
 *Testbed-DB* and  *Mutant-Status-DB* could be the same schema in the database or implemented as different schemas in Oracle database.  *Mutants-DB*  corresponds to the generated and saved source code files in physical path. Their names also are  kept in  *Mutant-Status-DB*. *Configuration-DB* corresponds to the initial properties of the project contains the physical path info, working character set and database connection information. 
 
@@ -57,16 +57,16 @@ This script file creates database tables that are listed below.
 |------------------+------------------+------------------|
 |SOURCE_FOLDER_NAME| Physical path to the source code of the project |C:\\mutation_testing\\source|
 |FILE_OPEN_CHARSET|File content character set|windows-1252|
-|READ_FOLDER_NAME|Physical path of mutants  for Mutant Test Case Executor|C:\\mutation_testing\\produced_ast\\|
-|WRITE_FOLDER_NAME|Physical path of mutants  for Mutant Generator|C:\\mutation_testing\\produced_ast\\|
+|READ_FOLDER_NAME|Physical path of mutants  for Test Case Execution|C:\\mutation_testing\\produced_ast\\|
+|WRITE_FOLDER_NAME|Physical path of mutants  for Mutant Generation |C:\\mutation_testing\\produced_ast\\|
 |FILE_LOAD_CHARSET|File content character set|windows-1252|
-|DB_USERNAME|Username of Mutant Status Database|muplsql|
-|DB_PASSWORD|Login password  of Mutant Status Database|muplsql|
-|DB_URL|Mutant Status database connection information for Java application|jdbc:oracle:thin:@localhost:1521:xe|
-|DB_MUTANT_USERNAME|Username of Testbed Database|scott|
-|DB_MUTANT_PASSWORD|Login password  of Testbed Database|tiger|
+|DB_USERNAME|Username of Mutant-Status-DB|muplsql|
+|DB_PASSWORD|Login password  of Mutant-Status-DB|muplsql|
+|DB_URL|Connection information of Mutant-Status-DB (for Java application)|jdbc:oracle:thin:@localhost:1521:xe|
+|DB_MUTANT_USERNAME|Username of Testbed-DB|scott|
+|DB_MUTANT_PASSWORD|Login password  of Testbed-DB|tiger|
 |DB_SCHEMA_NAME|Schema name of test case executor package (PKG_MUTATION)|hr|
-|DB_MUTANT_URL|Testbed database connection information for Java application|jdbc:oracle:thin:@localhost:1521:xe|
+|DB_MUTANT_URL|Connection information of Testbed-DB (for Java application)|jdbc:oracle:thin:@localhost:1521:xe|
 
   - Database users should have a grant to created database objects for mutation testing
   - Physical path of source codes should be matched on the list at the table *TMUTATION*
