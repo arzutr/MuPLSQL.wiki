@@ -68,7 +68,7 @@ This script file creates database tables that are listed below.
 |DB_SCHEMA_NAME|Schema name of test case executor package (PKG_MUTATION)|hr|
 |DB_MUTANT_URL|Connection information of Testbed-DB (for Java application)|jdbc:oracle:thin:@localhost:1521:xe|
 
-  - Database users should have a grant to created database objects for mutation testing
+  - Database users must have a grant access to created database objects for mutation testing
   - Physical path of source codes should be matched on the list at the table *TMUTATION*
     Physical path is defined as value of property *SOURCE_FOLDER_NAME*
 
@@ -84,7 +84,7 @@ saved in the physical path already defined for property value of *WRITE_FOLDER_N
 
 ** Installation and SetUp for Test Case Execution
 
-When mutant generation is completed, the next step is testing mutants with existing test cases.
+When mutant generation is completed, the next step is to test mutants with existing test cases.
 
 Three important steps exist:
 
