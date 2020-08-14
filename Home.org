@@ -86,7 +86,7 @@ saved in the physical path already defined for property value of *WRITE_FOLDER_N
 
 When mutant generation is completed, the next step is to test mutants with existing test cases.
 
-Three important steps exist:
+Two important steps exist:
 
 1. *PKG_MUTATION* should be deployed in the database and database users have a grant to execute all of objects defined in test cases
 1. Database connections and mutants file paths should be defined in *muPLSQL.properties* file
