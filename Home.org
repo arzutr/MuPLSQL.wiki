@@ -1,4 +1,4 @@
-*Overview*
+** Overview
 
 muPLSQL is a toolset for mutation testing of PL/SQL programs. The following figure depicts the main components of the toolset and their ordered steps of interaction with databases. 
 
