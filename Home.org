@@ -127,12 +127,12 @@ The sample generated PL/SQL code of test case as follows:
 
 *** How to add a new mutation operator
 
-*muPLSQL* requires two definitions on database table and java source code. 
+*muPLSQL* requires two definitions on database table and Java source code to be able to incorporate a new mutation operator. 
 
-Every Mutant generator class extends from MITransformer class. 
+Every Mutant generator class extends from the MITransformer class as depicted below. 
  
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/MutationTransformer.JPG]]
 
-A sample object diagram of MutationOperator Implementation is shown in figure below.
+A sample object diagram of MutationOperator Implementation is shown in the figure below.
 
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/MainClass.JPG]]
