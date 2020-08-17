@@ -1,6 +1,6 @@
 ** Overview
 
-muPLSQL is a toolset for mutation testing of PL/SQL programs. The following figure depicts the main components of the toolset and their ordered steps of interaction with databases.
+*muPLSQL* is a toolset for mutation testing of PL/SQL programs. The following figure depicts the main components of the toolset and their ordered steps of interaction with databases.
 
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/figure_muplsql.png]]
 
@@ -21,11 +21,11 @@ muPLSQL is a toolset for mutation testing of PL/SQL programs. The following figu
   1. Version of Java Development Kit (JDK) >= 1.8
   1. Oracle Database instance  >= Oracle 9i
 
-** Installation and SetUp For Mutant Generation
+** Installation and Set-Up For Mutant Generation
 
 *Assumption*: There already exists a working Oracle installed.
 
-*Step1: Configuration for database objects*
+*Step 1: Configuration for database objects*
 
 - Create Tables
 
@@ -48,7 +48,7 @@ This script file creates database tables that are listed below.
 
 - Add definition to the *TMUTATION* table about database objects (package/procedure/function) that will be subject to mutation testing
 
-*Step2: Configuration for Java Executable(muPLSQL)*
+*Step 2: Configuration for Java Executable(muPLSQL)*
 
   - properties file (muPLSQL.properties) should contain mandatory properties listed in the following table.
 
@@ -81,7 +81,7 @@ java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLS
 When mutant generation is completed, created mutants are saved in the *TMUTATION_OPERATIONS* table on the database and changed source codes are
 saved in the physical path already defined for property value of *WRITE_FOLDER_NAME*.
 
-** Installation and SetUp for Test Case Execution
+** Installation and Set-Up for Test Case Execution
 
 When mutant generation is completed, the next step is to test mutants with existing test cases.
 
@@ -100,7 +100,7 @@ java -cp  C:\Java\jdk1.8.0_251\bin;.\deploy\muPLSQL.jar;.\lib\ojdbc6.jar;.\muPLS
 
 
 
-*** How to add Test Case
+*** How to add a Test Case
 
 Test cases are composed of PL/SQL codes. *RUN_TESTCASE_PRC* method of PKG_MUTATION package is called and executed by *muPLSQL* for each deployed mutant on database.
 
@@ -113,21 +113,21 @@ Test cases are composed of PL/SQL codes. *RUN_TESTCASE_PRC* method of PKG_MUTATI
 
 ```
 
-When  *test case execution* is started, steps of test case execution as follows:
+When  *test case execution* is started, steps of test case execution are as follows:
  - Read configuration file and connect to the database. 
  - Read mutants and follow the following steps for each mutant
- - Deploy Mutant (Action performed by java part of muPLSQL)
- - Execute Test Cases (Action performed by  PKG_MUTATION  is called from muPLSQL  for each deployed mutant and insert result into TMUTATION_TESTCASE_EXEC table)
- - Update status of mutant in *TMUTATION_OPERATIONS* (value of IS_RUN column is updated from 0 to 1)
+ - Deploy each mutant 
+ - Execute test cases (Action performed by  PKG_MUTATION is called from *muPLSQL* for each deployed mutant upon which results are inserted into the TMUTATION_TESTCASE_EXEC table)
+ - Update the status of each mutant in *TMUTATION_OPERATIONS* (value of IS_RUN column is updated from 0 to 1)
 
-When  *RUN_TESTCASE_PRC* method of the *PKG_MUTATION* package  is called with mutant_id(pion_mutant_id),mutant_name(piov_new_object_name) parameters, corresponding test cases are retrieved from database. PL/SQL code is generated to execute for each retrieved test case. 
+When  *RUN_TESTCASE_PRC* method of the *PKG_MUTATION* package is called with mutant_id(pion_mutant_id),mutant_name(piov_new_object_name) parameters, corresponding test cases are retrieved from the database. PL/SQL code is generated to execute for each retrieved test case. 
 
 The sample generated PL/SQL code of test case as follows:
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/generated_codeblock.png]]
 
 *** How to add a new mutation operator
 
-muPLSQL requires two definitions on database table and java source code. 
+*muPLSQL* requires two definitions on database table and java source code. 
 
 Every Mutant generator class extends from MITransformer class. 
  
