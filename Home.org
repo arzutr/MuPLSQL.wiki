@@ -123,7 +123,7 @@ When  *test case execution* is started, steps of test case execution are as foll
 When  *RUN_TESTCASE_PRC* method of the *PKG_MUTATION* package is called with mutant_id(pion_mutant_id),mutant_name(piov_new_object_name) parameters, corresponding test cases are retrieved from the database. PL/SQL code is generated to execute for each retrieved test case. 
 
 The sample generated PL/SQL code of test case as follows:
-[[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/generated_codeblock.png]]
+[[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/code_block.png]]
 
 *** How to add a new mutation operator
 
@@ -136,3 +136,11 @@ Every Mutant generator class extends from the MITransformer class as depicted be
 A sample object diagram of MutationOperator Implementation is shown in the figure below.
 
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/MainClass.JPG]]
+
+There are four steps to implement a new mutation operator:
+
+1. Create a new Java class file extends from MITransformer class for a new mutation operator
+1. Add implementation such as specific properties of mutation operator into source code of Java class for a new mutation operator
+1. Add list of mutation operators into OperatorLoader class 
+1. Insert a new record for created mutation operator to the TMUTATION_OPERATORS table of *Mutants-DB* 
+
