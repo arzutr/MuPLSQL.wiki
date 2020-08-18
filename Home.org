@@ -141,6 +141,6 @@ There are four steps to implement a new mutation operator:
 
 1. Create a new Java class file extends from MITransformer class for a new mutation operator
 1. Add implementation such as specific properties of mutation operator into source code of Java class for a new mutation operator
-1. Add list of mutation operators into OperatorLoader class 
-1. Insert a new record for created mutation operator to the TMUTATION_OPERATORS table of *Mutants-DB* 
+1. Add a new class to the list of mutation operators in the OperatorLoader class 
+1. Insert a new record into the TMUTATION_OPERATORS table of *Mutants-DB* for created mutation operator
 
