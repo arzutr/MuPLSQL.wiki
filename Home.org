@@ -139,8 +139,8 @@ A sample object diagram of MutationOperator Implementation is shown in the figur
 
 There are four steps to implement a new mutation operator:
 
-1. Create a new Java class file extends from MITransformer class for a new mutation operator
-1. Add implementation such as specific properties of mutation operator into source code of Java class for a new mutation operator
-1. Add a new class to the list of mutation operators in the OperatorLoader class 
-1. Insert a new record into the TMUTATION_OPERATORS table of *Mutants-DB* for created mutation operator
+1. Creating a new Java class file extends from MITransformer class for a new mutation operator
+1. Adding implementation such as specific properties of mutation operator into source code of Java class for a new mutation operator
+1. Adding a new class to the list of mutation operators in the OperatorLoader class 
+1. Inserting a new record into the TMUTATION_OPERATORS table of *Mutants-DB* for created mutation operator
 
