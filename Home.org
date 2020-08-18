@@ -123,6 +123,7 @@ When  *test case execution* is started, steps of test case execution are as foll
 When  *RUN_TESTCASE_PRC* method of the *PKG_MUTATION* package is called with mutant_id(pion_mutant_id),mutant_name(piov_new_object_name) parameters, corresponding test cases are retrieved from the database. PL/SQL code is generated to execute for each retrieved test case. 
 
 The sample generated PL/SQL code of test case as follows:
+
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/code_block.png]]
 
 *** How to add a new mutation operator
