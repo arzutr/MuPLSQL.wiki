@@ -1,6 +1,6 @@
 ** Overview
 
-*muPLSQL* is a toolset for mutation testing of PL/SQL programs. The following figure depicts the main components of the toolset and their ordered steps of interaction with databases.
+*muPLSQL* is a tool for mutation testing of PL/SQL programs. The following figure depicts the main components of the tool and their ordered steps of interaction with databases.
 
 [[https://github.com/arzutr/oracle_plsql_sample/blob/master/images/figureMuplsql.png]]
 
