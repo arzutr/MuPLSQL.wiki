@@ -11,7 +11,7 @@
 1. Mutants are generated and their names are kept in the database
 1. Generated mutants are saved to a given physical path in the working system
 1. Configuration is read for test case execution
-1. List of mutants are retrieved for their deployment on the database (steps from 7 to 10 are processed until all of the generated mutants are deployed and executed)
+1. List of mutants are retrieved for their deployment on the database (steps from 7 to 8 are processed until all of the generated mutants are deployed and executed)
 1. Each mutant is read from the provided physical path and deployed to *Testbed-DB* 
 1. Test case execution results are saved and status of the executed mutant is updated in *Mutant-Status-DB* 
 
